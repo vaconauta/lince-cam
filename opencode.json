@@ -1,0 +1,11 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "permission": {
+    "read": { "*": "ask", "D:\\Bruno\\LinceCam\\**": "allow" },
+    "edit": { "*": "ask", "D:\\Bruno\\LinceCam\\**": "allow" },
+    "glob": { "*": "ask", "D:\\Bruno\\LinceCam\\**": "allow" },
+    "grep": { "*": "ask", "D:\\Bruno\\LinceCam\\**": "allow" },
+    "list": { "*": "ask", "D:\\Bruno\\LinceCam\\**": "allow" },
+    "external_directory": { "*": "ask", "D:\\Bruno\\LinceCam\\**": "allow" }
+  }
+}

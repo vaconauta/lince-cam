@@ -1,0 +1,9 @@
+# saídas do build (regeneradas pelo build.sh)
+out/
+*.apk
+*.apk.idsig
+# rascunhos, backups e capturas de teste
+tmp/
+# apps de referência, fotos e vídeos de teste (só a nota de engenharia reversa entra)
+ref_apps/*
+!ref_apps/RE_Rabbit_e_SamsungCamera.md
